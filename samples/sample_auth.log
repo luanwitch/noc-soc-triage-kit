@@ -1,0 +1,14 @@
+Dec 22 08:12:04 srv-app01 sshd[10412]: Accepted publickey for deploy from 10.20.1.15 port 52410 ssh2: ED25519 SHA256:SyntheticKeyFingerprint001
+Dec 22 09:05:11 srv-app01 sshd[10501]: Failed password for operacoes from 192.0.2.15 port 49120 ssh2
+Dec 22 09:05:44 srv-app01 sshd[10501]: Accepted password for operacoes from 192.0.2.15 port 49120 ssh2
+Dec 22 10:14:02 srv-app01 sshd[10820]: Invalid user admin from 198.51.100.77 port 41102
+Dec 22 10:14:09 srv-app01 sshd[10820]: Failed password for invalid user admin from 198.51.100.77 port 41102 ssh2
+Dec 22 10:15:18 srv-app01 sshd[10831]: Failed password for root from 198.51.100.77 port 41155 ssh2
+Dec 22 14:01:05 srv-app01 sshd[11201]: Failed password for root from 203.0.113.45 port 55001 ssh2
+Dec 22 14:01:12 srv-app01 sshd[11202]: Invalid user postgres from 203.0.113.45 port 55008
+Dec 22 14:01:14 srv-app01 sshd[11202]: Failed password for invalid user postgres from 203.0.113.45 port 55008 ssh2
+Dec 22 14:01:30 srv-app01 sshd[11209]: Failed password for invalid user oracle from 203.0.113.45 port 55019 ssh2
+Dec 22 14:02:02 srv-app01 sshd[11215]: Failed password for root from 203.0.113.45 port 55040 ssh2
+Dec 22 14:02:45 srv-app01 sshd[11222]: Failed password for invalid user ubuntu from 203.0.113.45 port 55077 ssh2
+Dec 22 14:03:11 srv-app01 sshd[11230]: Connection closed by authenticating user root 203.0.113.45 port 55102 [preauth]
+Dec 22 14:03:49 srv-app01 sshd[11241]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root

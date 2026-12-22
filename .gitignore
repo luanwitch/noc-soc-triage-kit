@@ -1,0 +1,19 @@
+# Saidas geradas e ambiente local
+output/
+.env
+.env.*
+
+# Python / Virtualenv / Testes
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
